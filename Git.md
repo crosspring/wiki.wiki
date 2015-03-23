@@ -1,5 +1,3 @@
-[terug](Crosspring)
-
 ## Inhoud's Opgave
 - [Inleiding](#inleiding)
 - [Installeren](#installeren)
