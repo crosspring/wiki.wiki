@@ -2,6 +2,15 @@
 
 - [Home](Home)
 - [Git](Git)
+    - [Inleiding](Git#inleiding)
+    - [Installeren](Git#installeren)
+    - [Gebruik](Git#gebruik)
+        - [Init & add remote](Git#initenaddremote)
+        - [Clone](Git#clone)
+        - [Add, commit & push](Git#addcommitpush)
+        - [Checkout](Git#checkout)
+        - [Branch](Git#branch)
+        - [Merge](Git#merge)
 - [Composer](Composer)
 - [PHP](PHP)
     - **PHP Installatie**
