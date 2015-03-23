@@ -8,4 +8,8 @@
         - [Linux](PHP-Installatie-Linux)
         - [Windows](PHP-Installatie-Windows)
         - [Mac](PHP-Installatie-Mac)
+    - [PHP Virtual Hosts](PHP-Virtual-Hosts)
+        - [Linux](PHP-Virtual-Hosts-Linux)
+        - [Windows](PHP-Virtual-Hosts-Windows)
+        - [Mac](PHP-Virtual-Hosts-Mac)
 - [Laravel](Laravel)
