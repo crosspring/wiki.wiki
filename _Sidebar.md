@@ -1,5 +1,6 @@
 #Inhoud's Opgave
 
+- [Home](Home)
 - [Git](Git)
 - [Composer](Composer)
 - [PHP](PHP)
