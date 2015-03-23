@@ -1,5 +1,3 @@
-# Git
-
 [terug](../README.md)
 
 ## Inhoud's Opgave
