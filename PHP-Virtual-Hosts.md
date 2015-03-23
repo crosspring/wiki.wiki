@@ -1,4 +1,4 @@
 ## Inhoud's opgave
-- [Linux](PHP-Virtual-Host-Linux)
-- [Windows](PHP-Virtual-Host-Windows)
-- [Mac](PHP-Virtual-Host-Mac)
+- [Linux](PHP-Virtual-Hosts-Linux)
+- [Windows](PHP-Virtual-Hosts-Windows)
+- [Mac](PHP-Virtual-Hosts-Mac)
