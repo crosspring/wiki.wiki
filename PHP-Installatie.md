@@ -1,4 +1,4 @@
 ## Inhoud's opgave
-- [Linux](Linux.md)
-- [Windows](Windows.md)
-- [Mac](Mac.md)
+- [Linux](PHP Installatie Linux)
+- [Windows](PHP Installatie Windows)
+- [Mac](PHP Installatie Mac)
