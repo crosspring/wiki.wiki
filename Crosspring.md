@@ -1,5 +1,3 @@
-# Crosspring
-
 Verzameling van tutorials en uitleg voor Crosspring projecten.
 
 ## Inhoud's opgave
