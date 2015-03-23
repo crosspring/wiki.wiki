@@ -2,7 +2,7 @@
 - [Inleiding](#inleiding)
 - [Installeren](#installeren)
 - [Gebruik](#gebruik)
-    * [Init en Add Remote](#initenaddremote)
+    * [Init & Add Remote](#initenaddremote)
     * [Clone](#clone)
     * [Add, Commit & Push](#addcommitpush)
     * [Checkout](#checkout)
@@ -43,7 +43,7 @@ Om een lijst te zien voor alle commands die je met Git kan gebruiken kan je in j
 De makkelijkste manier om git te gebruiken is via de terminal(Git Bash op Windows). Ik leg daarom ook alleen maar uit hoe je het via de terminal moet gebruiken.
 
 <a name="initenaddremote"></a>
-####Init en Add Remote
+####Init & Add Remote
 
 Als je een nieuwe repository aan wilt maken moet je dat eerst doen op de service die je wilt gebruiken. Na het aanmaken van de repository maak je via de terminal een nieuwe map aan met de zelfde naam als de repository
 
