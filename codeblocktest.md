@@ -1,16 +1,14 @@
-```markdown
-    Code block test
+    PHP block code
     ```php
     Route::get('hoi', function() {
-        return 'hoi';        
+        return 'hoi';
     });
-    ```        
-```
-
-outputs:
+    ```
+    
+Outputs:
 
 ```php
 Route::get('hoi', function() {
-    return 'hoi';        
+    return 'hoi';
 });
 ```
