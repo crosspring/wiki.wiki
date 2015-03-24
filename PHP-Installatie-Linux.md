@@ -14,7 +14,60 @@ Er zijn geen echte voordelen aan een php op je eigen systeem en daarom raad ik j
 Ik ga er vanuit dat je Ubuntu of één van de varianten van Ubuntu Linux hebt geinstalleerd. Als je dat niet hebt zullen de verschillen waarschijnlijk niet verschikkelijk groot zijn. Maar als dat wel zo is moet je zelf in je oneindige wijsheid het probleem oplossen... of aan iemand anders vragen misschien.
 
 <a name="packagemanager"></a>
-### Package Manager
+### package manager install php5
+
+Het installeren van php op een Ubuntu linux is niet al te moeilijk. Er zijn goede packages voor gemaakt om het installeren makkelijk te maken en snel.
+
+Om te beginnen open je de terminal. In de terminal voer je de volgende command in.
+
+```
+sudo apt-get install php5
+```
+
+Deze package installeert automatisch apache2 en php5. Als de installatie klaar is kan je met je browser naar localhost gaan. Op je localhost krijg je een pagina met informatie over je apache server, als dit niet het geval is, is de installatie niet goed gegaan.
+
+Na de installatie van je php5 en apache2 kunnen we mysql installeren. Het installeren van mysql kan met de volgende command.
+
+```
+sudo apt-get install mysql-server
+```
+
+Dat is alles wat je hoeft te doen voor het installeren van mysql op linux. Je php kan nog niet communiceren met je mysql server dus je moet eerst nog een driver installeren. Daarnaast installeren we ook gelijk een andere extensie.
+
+Het installeren van de twee extensies kan met de volgende command.
+
+```
+sudo apt-get install php5-mcrypt php5-mysql
+```
+
+De ```php5-mcrypt``` extensie hebben we nodig om met Laravel aan de slag te gaan. Daarnaast gebruiken ook veel andere frameworks de mcrypt extensie. De ```php5-mysql``` extensie is een driver om je php5 met je mysql te laten communiceren. Zonder deze extensie kan je geen database gebruiken.
+
+Als deze twee extensies geinstalleerd zijn moeten we een paar regels veranderen in de apache2 configuratie file. Open het bestand met de volgende command.
+
+```
+sudo nano /etc/apache2/apache2.conf
+```
+
+Als het bestand open is moet je naar beneden scrollen en zoek je naar een paar regels met ```AllowOverride None``` erin. Verander deze regels naar ```AllowOverride All```. Als dit gedaan is kunnen we de rewrite module aanzetten van apache2. Dit is nodig voor Laravel, zo kan laravel de url's mooier maken en meer leesbaar voor mensen. De rewrite module aanzetten in apache2 kan met de volgende command.
+
+```
+sudo a2enmod rewrite
+```
+Daarna zetten we ook gelijk Mcrypt en Mysql aan in php5.
+
+```
+sudo php5enmod mcrypt
+sudo php5enmod mysql
+```
+
+Nu hoeven we alleen nog maar apache2 te restarten en dan ben je klaar.
+
+```
+sudo service apache2 restart
+```
+
+Nu je php hebt geinstalleerd kan je Virtual Hosts instellen en [Composer](Composer) installeren
+
 
 <a name="xampp"></a>
 ### Xampp
