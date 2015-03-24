@@ -1,6 +1,6 @@
 ```markdown
 Code block test
-```php
+    ```php
 Route::get('hoi', function() {
     return 'hoi';        
 });
