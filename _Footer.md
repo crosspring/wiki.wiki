@@ -3,4 +3,4 @@
 - Php
 - Php Installatie Mac, Windows
 - Laravel
-- Composer
+- Composer gebruik
