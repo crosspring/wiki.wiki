@@ -76,3 +76,6 @@ sudo /opt/lampp/xampp restart
 ```
 
 Nu is de istallatie klaar van PHP. Nu kan je de installatie van composer doen en het toevoegen van virtual hosts.
+
+Het kan zijn dat er een probleem is met de openssl van xampp, hier is een oplossing.
+[link](http://amekmani.com/tutorials/composer-ssl-fix-mac-os-x-xampp/)
