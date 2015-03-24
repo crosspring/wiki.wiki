@@ -1,6 +1,6 @@
 ## Inhoud's Opgave
 - [Inleiding](#inleiding)
-- [Installatie](#installatie)
+- [Installeren](#installeren)
   - [Windows](#windows)
   - [Unix](#unix)
 - [Gebruik](#gebruik)
@@ -12,8 +12,8 @@ Composer is een package manager voor PHP. Met composer kan je makkelijk packages
 
 Composer lijkt is sterk geinspireerd van Nodejs's package manager Node Package Manager(NPM) en Ruby's Bundler. Composer gebruik je via de terminal. Er is ook een website gemaakt voor alle packages genaamd [Packagist](https://packagist.org/). Op deze site staan alle packages die je dan downloaden met Composer.
 
-<a name="installatie"></a>
-###Installatie
+<a name="installeren"></a>
+###Installeren
 
 Je moet wel PHP op je computer geinstalleerd hebben staan om gebruik te maken van Composer. Om PHP te installeren kan je naar de [PHP](PHP) pagina gaan en dan installatie.
 
