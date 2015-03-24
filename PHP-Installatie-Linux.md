@@ -14,7 +14,7 @@ Er zijn geen echte voordelen aan een php op je eigen systeem en daarom raad ik j
 Ik ga er vanuit dat je Ubuntu of één van de varianten van Ubuntu Linux hebt geinstalleerd. Als je dat niet hebt zullen de verschillen waarschijnlijk niet verschikkelijk groot zijn. Maar als dat wel zo is moet je zelf in je oneindige wijsheid het probleem oplossen... of aan iemand anders vragen misschien.
 
 <a name="packagemanager"></a>
-### package manager install php5
+### Package Manager
 
 Het installeren van php op een Ubuntu linux is niet al te moeilijk. Er zijn goede packages voor gemaakt om het installeren makkelijk te maken en snel.
 
