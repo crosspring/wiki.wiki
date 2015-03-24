@@ -1,8 +1,8 @@
 ```markdown
-Code block test
+    Code block test
     ```php
-Route::get('hoi', function() {
-    return 'hoi';        
-});
+    Route::get('hoi', function() {
+        return 'hoi';        
+    });
     ```        
 ```
