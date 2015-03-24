@@ -1,6 +1,6 @@
 ##### Todo list
 
 - Php
-- Php Installatie Mac, Windows en Linux(via package manager)
+- Php Installatie Mac, Windows
 - Laravel
 - Composer
