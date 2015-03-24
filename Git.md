@@ -10,7 +10,7 @@
     * [Merge](#merge)
 
 <a name="inleiding"></a>
-###Inleiding test
+###Inleiding
 
 Bij Crosspring maken we gebruik van Git. Git is een versiebeheersysteem. Omdat we vaak met meerdere personen aan een project werken kan het gebeuren dat we aan de zelfde code werken tegelijkertijd. Dat kan voor problemen zorgen. Om dit probleem op te lossen gebruiken we Git.
 
