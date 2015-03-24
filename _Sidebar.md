@@ -12,6 +12,11 @@
         - [Branch](Git#branch)
         - [Merge](Git#merge)
 - [Composer](Composer)
+    - [Inleiding](Composer#inleiding)
+    - [Installeren](Composer#installeren)
+        - [Windows](Composer#windows)
+        - [Unix](Composer#unix)
+    - [Gebruik](Composer#gebruik)
 - [PHP](PHP)
     - **PHP Installatie**
         - [Linux](PHP-Installatie-Linux)
