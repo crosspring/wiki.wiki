@@ -6,3 +6,11 @@
     });
     ```        
 ```
+
+outputs:
+
+```php
+Route::get('hoi', function() {
+    return 'hoi';        
+});
+```
