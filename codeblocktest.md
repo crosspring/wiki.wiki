@@ -4,5 +4,5 @@ Code block test
 Route::get('hoi', function() {
     return 'hoi';        
 });
-```        
+    ```        
 ```
