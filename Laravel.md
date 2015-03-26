@@ -1,3 +1,3 @@
 ##Laracast - Laravel Tutorials
 
-[Laravel Tutorials](https://laracasts.com/series/laravel-5-fundamentals/)
+<a target="_blank" href="https://laracasts.com/series/laravel-5-fundamentals/">Tutorials</a>
