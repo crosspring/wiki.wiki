@@ -22,3 +22,7 @@
         - [Windows](PHP-Virtual-Hosts-Windows)
         - [Mac](PHP-Virtual-Hosts-Mac)
 - [Laravel](Laravel)
+
+## Overige links
+
+[Hackr](http://hackr.io/)
